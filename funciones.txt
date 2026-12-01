@@ -1,0 +1,4 @@
+# Funciones
+- Revisar estado
+- Asignar gravedad
+- Solucionar incidencias
